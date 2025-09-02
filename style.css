@@ -1,0 +1,16 @@
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+hr{
+    height: 5px;
+    background-color: gray;
+}
+
+.bg-gray{
+    background-color: gray;
+    text-align: left;
+}
+
